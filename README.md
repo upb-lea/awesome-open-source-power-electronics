@@ -66,6 +66,7 @@ Missing Tool? -> Open an Issue or open a pull request.
 | [KiCad](https://www.kicad.org/) | Schematic and layout editor. |  <ul><li><a href="https://en.wikipedia.org/wiki/KiCad">Wikipedia</a></li><li> <a href="https://gitlab.com/kicad">GitLab</a></li> </ul> | ![](Images/KiCad.png)|
 | [KiClearance](https://github.com/upb-lea/KiClearance) | Generate clearance rules for KiCAD by a human-readable easy-to-use table. |  <ul><li> <a href="https://github.com/upb-lea/KiClearance">GitHub</a></li> <li> <a href="https://upb-lea.github.io/KiClearance/intro.html">Documentation</a></li> </ul> | ![](Images/KiClearance.png)|
 |[LibrePCB](https://librepcb.org/) | A powerful, innovative and intuitive EDA tool for everyone! | <ul><li> <a href="https://github.com/LibrePCB/LibrePCB">GitHub</a></li> <li><a href="https://librepcb.org/docs/">Docs</a></li> </ul> | ![](Images/LibrePCB.png)|
+| [PCB Trace Width & Current Calculator](https://tovior.com/resources/trace-width-and-current-calculator/) | Free, no-login browser estimator for IPC-2152 trace width, temperature rise, and high-current copper weight planning. | <ul><li><a href="https://tovior.com/resources/trace-width-and-current-calculator/">Calculator</a></li> <li><a href="https://tovior.com/resources/high-current-thermal-controlled-impedance-pcb/">Thermal PCB Guide</a></li></ul> | |
 
 
 ## Calculation and Automatisation
